@@ -59,9 +59,6 @@ The workflow included:
 
 ## Data Source
 
-**Original dataset source:**  
-`[ADD ORIGINAL SOURCE HERE]`
-
 The raw dataset is not included in this repository.
 
 ## Dataset Coverage
