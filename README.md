@@ -107,11 +107,6 @@ The analysis covers **44 industrial companies** with historical company-level fi
 | Performance Segment | Margin-growth classification       |
 | Strategic Priority  | Management-oriented classification |
 
-**Dataset source:** `[ADD ORIGINAL DATASET SOURCE HERE]`
-
-**Time period:** `[ADD ACTUAL PERIOD HERE]`
-
-**Important:** The raw dataset is not included in this repository unless redistribution is permitted. The `data/README.md` file documents the source and retrieval information.
 
 ---
 
